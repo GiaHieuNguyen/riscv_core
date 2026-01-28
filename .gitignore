@@ -1,0 +1,13 @@
+# ModelSim/Questa simulation artifacts
+vsim.wlf
+tasks.json
+work/
+transcript
+
+# If your 'work' directory is inside specific paths, use:
+Single_cycle/sim/work/
+
+# General patterns for the files in your image
+*.qdb
+*.qpg
+*.qtl

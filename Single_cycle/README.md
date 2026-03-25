@@ -44,9 +44,4 @@ Makefile targets
 - `gen_golden`: Runs the Python golden-trace generator.
 - `clean`: Removes simulation artifacts.
 
-Recommended next steps
-- Replace direct hierarchical signal checks in `tb/tb_top.v` with a scoreboard-based interface so the TB remains resilient to RTL refactors (important before pipelining).
-- Change `hdl/d_mem.v` combinational read to a registered output to model memory latency (required for cache modeling later).
-- Add SystemVerilog Assertions (`sim/asserts.sv`) to capture ISA invariants.
 
-If you want, I can scaffold the SVA file and a scoreboard TB next.

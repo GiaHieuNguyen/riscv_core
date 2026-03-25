@@ -1,0 +1,23 @@
+# Questa/ModelSim build artifacts (local to Pipelined flow)
+sim/work/work/
+sim/work/log/
+sim/work/transcript
+sim/work/*.wlf
+sim/work/*.ucdb
+sim/work/*.qdb
+sim/work/*.qpg
+sim/work/*.qtl
+sim/work/*.vstf
+sim/work/modelsim.ini
+
+# Optional local run outputs
+sim/work/coverage.ucdb
+sim/work/vsim.wlf
+
+# Editor and OS noise
+*.swp
+*~
+.DS_Store
+.vscode/
+.idea/
+git_commit_guide.md

@@ -10,7 +10,7 @@ module d_mem #(
     input                           WE,             // Write enable
     input                           RE,             // Read enable
     input       [3:0]               wr_strb,        // Write strobe
-    output  reg [DATA_WIDTH-1:0]    data_out        // Data output
+    output      [DATA_WIDTH-1:0]    data_out        // Data output
 );
     reg [DATA_WIDTH-1:0] dmem [0:MEM_SIZE-1];   // Data memory array
     localparam integer WORD_ADDR_WIDTH = $clog2(MEM_SIZE);
@@ -31,11 +31,6 @@ module d_mem #(
         end
     end
 
-    // assign data_out = dmem[word_addr];
-
-    always @(posedge clk) begin
-        if (RE) begin
-            data_out <= dmem[word_addr];
-        end
-    end
+    // Single-cycle datapath expects load data in the same cycle as MemRead.
+    assign data_out = RE ? dmem[word_addr] : {DATA_WIDTH{1'b0}};
 endmodule

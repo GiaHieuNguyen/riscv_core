@@ -1,5 +1,4 @@
 # RISC-V RV32I assembler + golden trace generator for this core
-
 import argparse
 import random
 import re

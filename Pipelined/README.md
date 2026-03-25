@@ -1,5 +1,3 @@
-# CORE.md
-
 ## 1. Project Overview
 
 This project implements a 5-stage pipelined RV32I-like core in:
@@ -148,7 +146,7 @@ The current assembly test includes:
 - NOP padding (`addi x0,x0,0`)
 
 
-## 6. Main Errors We Hit and Fixes
+## 6. Main Errors Hit and Fixes
 
 ### Error A: Compile-time register declaration conflict
 
